@@ -1,0 +1,111 @@
+# Visual Studio / .NET の一般的な無視設定
+# 推奨: https://github.com/github/gitignore/blob/main/VisualStudio.gitignore をベースに最小限に調整
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+out/
+publish/
+artifacts/
+
+# Visual Studio temporary files
+*.tmp
+*.tmp_proj
+*.log
+
+# NuGet
+packages/
+*.nupkg
+# NuGet v3
+project.lock.json
+project.assets.json
+.nuget/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+*.DotSettings.user
+
+# Resharper
+_ReSharper*/
+*.ReSharper
+*.DotSettings
+*.DotSettings.user
+
+# Visual Studio Code
+.vscode/
+
+# Test results / coverage
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+*.testresults
+
+# Profiling / performance
+*.vsp
+*.vspx
+*.etl
+
+# Publish / deployment
+*.Publish.xml
+*.azurePubxml
+publish/
+*.deployment
+
+# User secrets / local settings
+secrets.json
+local.settings.json
+appsettings.*.json
+
+# Database / local build artifacts
+*.mdf
+*.ldf
+*.db
+*.db3
+*.sqlite
+
+# Package managers
+node_modules/
+bower_components/
+
+# Logs
+*.log
+
+# Generated files
+Generated\ Files/
+
+# Rider caches, Visual Studio caches, ReSharper caches
+.idea/
+.vs/
+_ReSharper*/
+
+# MonoDevelop
+*.pidb
+*.userprefs
+
+# NCrunch
+*.ncrunch*
+.ncrunchsolution
+
+# dotCover
+*.dotCover
+
+# Coverage results
+coverage/
+
+# Files created by JetBrains Rider's NuGet restore
+.idea/.idea.*
+
+# End of file
